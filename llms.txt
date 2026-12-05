@@ -1,0 +1,49 @@
+# OAIRoute
+
+> OAIRoute is an OpenAI-compatible API gateway for frontier models. One key, one schema, one bill. Base URL: https://api.oairoute.com/v1
+
+OAIRoute routes text, reasoning, vision, image, video, music and speech requests from an OpenAI-compatible client to the selected upstream model. It also exposes Claude Messages, OpenAI Responses and Gemini native protocols. Seedance and Seedream use a separate domain and key.
+
+## Start
+
+- [Website](https://oairoute.com): product overview and live model catalog
+- [Console](https://api.oairoute.com): create keys, top up, read usage
+- [Quick start](https://docs.oairoute.com/guide/quickstart.md): first request in five minutes
+- [API reference](https://docs.oairoute.com/api/index.md): every endpoint
+- [Model pricing](https://docs.oairoute.com/api/model-pricing.md): how prices and groups work
+- [FAQ](https://docs.oairoute.com/support/faq.md): common errors
+
+## API
+
+- Base URL: `https://api.oairoute.com/v1`
+- Auth: `Authorization: Bearer YOUR_KEY`
+- Chat: `POST /v1/chat/completions`
+- Responses: `POST /v1/responses`
+- Claude Messages: `POST /v1/messages`
+- Gemini native: `POST /v1beta/models/{model}:generateContent`
+- Images: `POST /v1/images/generations`
+- Videos: `POST /v1/videos`, then `GET /v1/tasks/{id}`
+- Models: `GET /v1/models`
+- Public catalog: `GET https://api.oairoute.com/api/pricing`
+
+## Models
+
+- Live catalog: https://api.oairoute.com/api/pricing
+- Snapshot: https://github.com/OAI-Route/oairoute/blob/main/catalog.json
+- Model IDs are exact strings. A 404 means the ID is retired or not in your account group.
+
+## Domains
+
+- `api.oairoute.com` — text, vision, audio, most image and video models
+- `ark.oairoute.com` — Seedance and Seedream only, with a separate key and balance
+
+## Agent entry points
+
+- [AGENTS.md](https://github.com/OAI-Route/oairoute/blob/main/AGENTS.md)
+- [Examples](https://github.com/OAI-Route/oairoute-examples)
+- MCP documentation server: `https://www.oairoute.com/mcp`
+
+## Support
+
+- Email: support@oairoute.com
+- Telegram: https://t.me/oairoute

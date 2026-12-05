@@ -1,0 +1,21 @@
+Copyright (c) 2026 OAIRoute. All rights reserved.
+
+This repository contains product documentation, a machine-readable model catalog
+and agent instructions. It does not contain the gateway source code.
+
+No part of this repository may be copied, modified, distributed or used to train
+a model without prior written permission, except for brief quotations in a review
+or a link to the original.
+
+The OAIRoute name, logo, wordmark and brand assets are trademarks of OAIRoute.
+They may not be used in a way that suggests endorsement or affiliation without
+prior written permission.
+
+Model names and provider names mentioned in this repository are trademarks of
+their respective owners. OAIRoute is an independent gateway and is not affiliated
+with OpenAI, Anthropic, Google, xAI, DeepSeek, Alibaba, Moonshot, Zhipu, MiniMax,
+ByteDance, Midjourney or Suno.
+
+Requests sent through the gateway are proxied to official provider endpoints.
+
+Contact: support@oairoute.com
