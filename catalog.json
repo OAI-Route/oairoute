@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-05T14:23:05.750Z",
+  "updated": "2026-12-06T12:00:03.311Z",
   "source": "https://api.oairoute.com/api/pricing",
-  "count": 278,
+  "count": 279,
   "models": [
     "MiniMax-M3",
     "claude-fable-5",
@@ -102,6 +102,7 @@
     "gpt-4.1-2025-04-14",
     "gpt-4.1-mini",
     "gpt-4.1-mini-2025-04-14",
+    "gpt-4.1-nano",
     "gpt-4.1-nano-2025-04-14",
     "gpt-4o",
     "gpt-4o-2024-05-13",
