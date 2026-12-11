@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10T18:22:01.670Z",
+  "updated": "2026-12-11T19:42:40.655Z",
   "source": "https://api.oairoute.com/api/pricing",
-  "count": 268,
+  "count": 266,
   "models": [
     "MiniMax-M3",
     "claude-fable-5",
@@ -80,13 +80,11 @@
     "gemini-4-hydrogen",
     "gemini-4-neon",
     "gemini-embedding-2-preview",
-    "gemini-flash-latest",
     "gemini-flash-lite-latest",
     "gemini-nano-banana-2.1",
     "gemini-nano-banana-2.1-c",
     "gemini-nano-banana-3",
     "gemini-omni-flash-preview",
-    "gemini-pro-latest",
     "gemini-robotics-er-1.6-preview",
     "glm-4-flash",
     "glm-4.1v-thinking-flash",
