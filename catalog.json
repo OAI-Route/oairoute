@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T18:21:51.806Z",
+  "updated": "2026-12-13T17:51:56.503Z",
   "source": "https://api.oairoute.com/api/pricing",
-  "count": 256,
+  "count": 259,
   "models": [
     "MiniMax-M3",
     "claude-fable-5",
@@ -244,6 +244,7 @@
     "nano-banana",
     "nano-banana-2",
     "nano-banana-pro",
+    "o3-mini",
     "omni-moderation-latest",
     "qwen3.7-max",
     "qwen3.7-plus",
@@ -254,6 +255,8 @@
     "space-bunny",
     "step-5-preview",
     "swap_face",
+    "text-embedding-3-large",
+    "text-embedding-ada-002",
     "tts-1",
     "tts-1-1106",
     "tts-1-hd",
