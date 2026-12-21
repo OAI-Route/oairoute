@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20T09:27:35.427Z",
+  "updated": "2026-12-21T10:41:51.560Z",
   "source": "https://api.oairoute.com/api/pricing",
-  "count": 237,
+  "count": 240,
   "models": [
     "MiniMax-M4-Highspeed",
     "claude-fable-5",
@@ -73,6 +73,7 @@
     "gemini-3.6-flash",
     "gemini-3.7-flash",
     "gemini-3.8-flash",
+    "gemini-3.8-flash-lite-tts",
     "gemini-3.8-flash-tts",
     "gemini-4-argon",
     "gemini-4-carbon",
@@ -93,6 +94,7 @@
     "glm-5.3",
     "glm-5.3-flash",
     "glm-5.3-flashx",
+    "glm-5.3-prime",
     "glm-5.4",
     "glm-5v-turbo",
     "gpt-4.1",
@@ -190,6 +192,7 @@
     "kimi-k3",
     "kimi-k3.1-pro",
     "kimi-k3.1-pro-highspeed",
+    "kimi-k3.1-pro-prime",
     "mimo-v2.5",
     "mimo-v2.5-pro",
     "mimo-v2.6-flash",
