@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-29T11:07:26.655Z",
+  "updated": "2026-12-30T10:50:22.403Z",
   "source": "https://api.oairoute.com/api/pricing",
-  "count": 240,
+  "count": 239,
   "models": [
     "MiniMax-M4-Highspeed",
     "NB-model-v2",
@@ -78,8 +78,6 @@
     "gemini-3.6-flash",
     "gemini-3.7-flash",
     "gemini-3.8-flash",
-    "gemini-3.8-flash-lite-tts",
-    "gemini-3.8-flash-tts",
     "gemini-4-argon",
     "gemini-4-carbon",
     "gemini-4-helium",
@@ -90,6 +88,7 @@
     "gemini-nano-banana-2.1",
     "gemini-nano-banana-3",
     "gemini-nano-banana-3-c",
+    "gemini-omni-flash-preview",
     "glm-4-flash",
     "glm-4.1v-thinking-flash",
     "glm-4.7-flash",
